@@ -100,15 +100,15 @@ eg.Flicking에 통합되지 않은 컴포넌트는 CoverFlicking과 CubeFlicking
 
 ### jindo.m.CoverFlicking
 판을 덮는 Cover 형태의 플리킹이 가능한 컴포넌트이다.
-![스크린샷 2015-09-24 오후 6.30.52.png](/files/86793)
+![cover](https://cloud.githubusercontent.com/assets/1383952/21473986/7bdb3752-cb5c-11e6-9aff-84ed2d75bdec.png)
 
 해당 컴포넌트는 eg.MovableCoord를 이용하면 보다 쉽게 작성할수 있다.
 - Cover Flicking 구현 예제 : http://codepen.io/egjs/pen/xwEpjz
-![스크린샷 2015-09-24 오후 6.33.11.png](/files/86794)
+![coverex](https://cloud.githubusercontent.com/assets/1383952/21473987/7c017b6a-cb5c-11e6-889e-583d038b65bd.png)
 
 ### jindo.m.CubeFlicking
 큐브 형태의 플리킹이 가능한 컴포넌트이다.
-![스크린샷 2015-09-24 오후 6.28.23.png](/files/86791)
+![cube](https://cloud.githubusercontent.com/assets/1383952/21473988/7c1a23ea-cb5c-11e6-9885-f32b8dc522df.png)
 
 - Cube Flicking 구현 예제 : http://codepen.io/egjs/pen/jPPqeR
-![스크린샷 2015-09-24 오후 6.29.28.png](/files/86792)
+![cubeex](https://cloud.githubusercontent.com/assets/1383952/21473989/7c1e8e26-cb5c-11e6-8388-a90b2cf414e6.png)
