@@ -1,1 +1,9 @@
-Welcome to the jindojs-jmc wiki!
+# Migration Guides
+
+- [jindo.m.Flicking](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Flicking)
+  - jindo.m.Flicking
+  - jindo.m.SlideFlicking
+  - jindo.m.PreviewFlicking
+- [jindo.m.Touch](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Touch)
+- [jindo.m.SlideReveal](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SlideRevael)
+
