@@ -27,10 +27,10 @@ slideout은 메인 컨텐츠만 `좌,우`영역으로 움직이면서, 메뉴가
 또한, slideout은 추가적으로 `터치에 의해 슬라이드 제어`가 가능하다.
 
 #### slideout 슬라이드
-![menu.gif](/files/102220)
+![menu](https://cloud.githubusercontent.com/assets/1383952/21473910/1b93cfc2-cb5b-11e6-94d1-a566671a9919.gif)
 
 #### jindo.m.SlideReveal 슬라이드
-![menu3.gif](/files/102221)
+![menu3](https://cloud.githubusercontent.com/assets/1383952/21473911/1baed39e-cb5b-11e6-9372-ce0b1a14acec.gif)
 
 
 ### 지원범위 고려
@@ -55,5 +55,4 @@ http://caniuse.com/#search=transform
 
 - slideout은 메뉴가 노출될때 컨텐츠 영역이 하드웨어 가속이 적용된다. 따라서, 컨텐츠 영역이 굉장히 크거나 긴 영역으로 구성될 경우,
 슬라이드시 성능 이슈가 발생할수 있다.
-![스크린샷 2015-11-23 오후 5.54.55.png](/files/102222)
-
+![2015-11-23 5 54 55](https://cloud.githubusercontent.com/assets/1383952/21473909/1b7092fa-cb5b-11e6-865d-a5528d8d483b.png)
