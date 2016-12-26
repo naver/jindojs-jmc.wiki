@@ -186,7 +186,8 @@ DynamicPlugin은 대용량 컨텐츠를 스크롤하기 위해서, jindo.m.Scrol
 
 ### jindo.m.PullPlugin
 PullPlugin은 Pull down/up을 구현하기 위해서, jindo.m.Scroll에서 사용하는 플러그인 모듈이다. 
-![스크린샷 2015-09-07 오후 2.55.38.png](/files/80797)
+![pull](https://cloud.githubusercontent.com/assets/1383952/21474057/c33bdae2-cb5d-11e6-863f-ddd35705e680.png)
+
 해당 기능은 iScroll4.x (http://cubiq.org/dropbox/iscroll4/examples/pull-to-refresh/) 에서는 지원하였으며, iScroll 5.x 에서는 지원하지 않고 있다.
 따라서, 현재 가이드하는 iScroll5 에서는 관련 기능을 구현 할수 없다.
 하지만, `eg.MovableCoord`를 이용하면 위와 같은 기능들보다 화려한 인터럭션을 쉽게 개발 할수 있다. 
@@ -199,7 +200,9 @@ PullPlugin은 Pull down/up을 구현하기 위해서, jindo.m.Scroll에서 사�
 ### jindo.m.IndexScroll
 IndexScroll은 아이폰의 전화번호부와 같은 UI를 구현한 컴포넌트이다. 
 해당 컴포넌트와 같은 기능을 구현하기 위해서는 `iscroll-probe 버전`을 이용하면 쉽게 개발할 수 있다.
-![스크린샷 2015-09-07 오후 2.47.57.png](/files/80790)
+
+![index](https://cloud.githubusercontent.com/assets/1383952/21474056/c3193cd0-cb5d-11e6-8b51-f60c601bf2fe.png)
+
 iscroll-probe 버전에서는 스크롤이 일어날 때 마다 "scroll" 이벤트를 사용할 수 있어서,
 스크롤과 함께 동작하는 UI를 구현 할 수 있다.
 
