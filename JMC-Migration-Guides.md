@@ -1,2 +1,2 @@
 
-- [jindo.m.SlideReveal](http://jindo.nhncorp.com/docs/jindo-mobile/archive/latest/doc/internal/classes/jindo.m.SlideReveal.html)
+- [jindo.m.SlideReveal](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SlideRevael)
