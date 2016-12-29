@@ -7,4 +7,6 @@
 - [jindo.m.Touch](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Touch)
 - [jindo.m.Scroll](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Scroll-(WIP)) `WIP`
 - [jindo.m.SlideReveal](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SlideRevael)
+- [jindo.m.Accordion](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Accordion)
+- [jindo.m.AjaxHistory](https://github.com/naver/jindojs-jmc/wiki/jindo.m.AjaxHistory)
 
