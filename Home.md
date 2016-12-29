@@ -10,4 +10,5 @@
 - [jindo.m.Accordion](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Accordion)
 - [jindo.m.AjaxHistory](https://github.com/naver/jindojs-jmc/wiki/jindo.m.AjaxHistory)
 - [jindo.m.KeyFrame](https://github.com/naver/jindojs-jmc/wiki/jindo.m.KeyFrame)
+- [jindo.m.LayerEffect](https://github.com/naver/jindojs-jmc/wiki/jindo.m.LayerEffect)
 
