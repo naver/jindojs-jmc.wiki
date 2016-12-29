@@ -11,7 +11,7 @@
 - [jindo.m.AjaxHistory](https://github.com/naver/jindojs-jmc/wiki/jindo.m.AjaxHistory)
 - [jindo.m.KeyFrame](https://github.com/naver/jindojs-jmc/wiki/jindo.m.KeyFrame)
 - [jindo.m.LayerEffect](https://github.com/naver/jindojs-jmc/wiki/jindo.m.LayerEffect)
-- [jindo.m.Visible)(http://naver.github.io/egjs/latest/doc/eg.Visible.html)
+- [jindo.m.Visible](http://naver.github.io/egjs/latest/doc/eg.Visible.html)
 - [jindo.m.MovableCoord](http://naver.github.io/egjs/latest/doc/eg.MovableCoord.html)
 - [jindo.m.scrollEnd](http://naver.github.io/egjs/latest/doc/jQuery.html#event:scrollEnd)
 - [jindo.m.Effect](http://gsgd.co.uk/sandbox/jquery/easing/)
