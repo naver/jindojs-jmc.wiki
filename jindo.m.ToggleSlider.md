@@ -74,7 +74,8 @@ $('.toggle').toggles({
 
   * UI 커스터마이징을 위한 [generator](https://proto.io/freebies/onoff/) 제공
 
-![flipswitch.png](/files/84835)
+<img width="553" alt="flipswitch" src="https://cloud.githubusercontent.com/assets/3255471/21709154/18f39796-d422-11e6-98b7-2e614b0d8fef.png">
+
 
   * CSS 클래스 지정 가능
 
