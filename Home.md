@@ -21,11 +21,11 @@
 - jindo.m.LayerManager : jQuery 를 이용하여 간단히 구현할 수 있으므로 지원안함
 - jindo.m.MoreContentButton : UX의 의존관계가 있어 컴포넌트로 지원안함
 - [jindo.m.Validation, jindo.m.Validator](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Validator)
-  - form element에 native로 제공하기 때문에 지원안함
+  - 단, validation 기능이 form element에서 기본으로 제공하기 때문에 native 가 요구사항을 만족하지 않는 경우에 한해 가이드를 참고한다.
 - [jindo.m.Slider](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Slider)
 - [jindo.m.Calendar/DatePicker](https://github.com/naver/jindojs-jmc/wiki/jindo.m.DatePicker)
 - [jindo.m.TextArea](https://github.com/naver/jindojs-jmc/wiki/jindo.m.TextArea)
-- jindo.m.TextInput(Validator 참고)
+- jindo.m.TextInput: TextInput 은 Validator 와 연계해 사용되는 컴포넌트로 실제로는 Validator 가 핵심인 컴포넌트이다. 따라서 TextInput 은 Validator 를 참고한다.
 - [jindo.m.SelectBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SelectBox)
 - [jindo.m.RadioButton/CheckBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.CheckBox)
 - [jindo.m.ToggleSlider](https://github.com/naver/jindojs-jmc/wiki/jindo.m.ToggleSlider)
