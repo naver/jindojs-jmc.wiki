@@ -20,12 +20,13 @@
 - [jindo.m.PreventClickEvent](http://jindo.dev.naver.com/blog/2015/01/733)
 - jindo.m.LayerManager : jQuery 를 이용하여 간단히 구현할 수 있으므로 지원안함
 - jindo.m.MoreContentButton : UX의 의존관계가 있어 컴포넌트로 지원안함
-- jindo.m.Validation, jindo.m.Validator : form element에 native로 제공하기 때문에 지원안함
+- [jindo.m.Validation, jindo.m.Validator](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Validator)
+  - form element에 native로 제공하기 때문에 지원안함
 - [jindo.m.Slider](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Slider)
-- jindo.m.Calendar/DatePicker
-- jindo.m.TextArea
-- jindo.m.TextInput(Validator)
-- jindo.m.SelectBox
-- jindo.m.RadioButton/CheckBox
-- jindo.m.ToggleSlider
+- [jindo.m.Calendar/DatePicker](https://github.com/naver/jindojs-jmc/wiki/jindo.m.DatePicker)
+- [jindo.m.TextArea](https://github.com/naver/jindojs-jmc/wiki/jindo.m.TextArea)
+- jindo.m.TextInput(Validator 참고)
+- [jindo.m.SelectBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SelectBox)
+- [jindo.m.RadioButton/CheckBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.CheckBox)
+- [jindo.m.ToggleSlider](https://github.com/naver/jindojs-jmc/wiki/jindo.m.ToggleSlider)
 
