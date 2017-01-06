@@ -115,4 +115,4 @@ jQuery 의존성을 갖는 라이브러리로, drag와 drop 모두 처리 가능
 
 사용하고자 하는 기능에 따라 jquery.pep.js외, 다른 라이브러리의 사용을 고려해 볼수도 있습니다.
 - 테이블 형태 목록의 d&d 처리는 [`Sortable`](https://github.com/RubaXa/Sortable)이 적합할 수 있습니다.
-  참고 : http://yobi.navercorp.com/Front-End/Jindo_to_jQuery/issue/24#comment-148067
+
