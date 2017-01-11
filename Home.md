@@ -1,32 +1,32 @@
 # Migration Guides
 
+- [jindo.m.Accordion](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Accordion)
+- [jindo.m.AjaxHistory](https://github.com/naver/jindojs-jmc/wiki/jindo.m.AjaxHistory)
+- [jindo.m.Calendar/DatePicker](https://github.com/naver/jindojs-jmc/wiki/jindo.m.DatePicker)
+- [jindo.m.Effect](http://gsgd.co.uk/sandbox/jquery/easing/)
 - [jindo.m.Flicking](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Flicking)
   - jindo.m.Flicking
   - jindo.m.SlideFlicking
   - jindo.m.PreviewFlicking
-- [jindo.m.Touch](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Touch)
-- [jindo.m.Scroll](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Scroll)
-- [jindo.m.SlideReveal](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SlideRevael)
-- [jindo.m.Accordion](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Accordion)
-- [jindo.m.AjaxHistory](https://github.com/naver/jindojs-jmc/wiki/jindo.m.AjaxHistory)
 - [jindo.m.KeyFrame](https://github.com/naver/jindojs-jmc/wiki/jindo.m.KeyFrame)
 - [jindo.m.LayerEffect](https://github.com/naver/jindojs-jmc/wiki/jindo.m.LayerEffect)
-- [jindo.m.Visible](http://naver.github.io/egjs/latest/doc/eg.Visible.html)
-- [jindo.m.MovableCoord](http://naver.github.io/egjs/latest/doc/eg.MovableCoord.html)
-- [jindo.m.scrollEnd](http://naver.github.io/egjs/latest/doc/jQuery.html#event:scrollEnd)
-- [jindo.m.Effect](http://gsgd.co.uk/sandbox/jquery/easing/)
-- [jindo.m.Morph](http://naver.github.io/egjs/latest/doc/jQuery.html#animate)
-- [jindo.m.Transition](http://naver.github.io/egjs/latest/doc/jQuery.html#animate)
-- [jindo.m.PreventClickEvent](http://jindo.dev.naver.com/blog/2015/01/733)
 - jindo.m.LayerManager : jQuery 를 이용하여 간단히 구현할 수 있으므로 지원안함
+- [jindo.m.Morph](http://naver.github.io/egjs/latest/doc/jQuery.html#animate)
 - jindo.m.MoreContentButton : UX의 의존관계가 있어 컴포넌트로 지원안함
-- [jindo.m.Validation, jindo.m.Validator](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Validator)
-  - 단, validation 기능이 form element에서 기본으로 제공하기 때문에 native 가 요구사항을 만족하지 않는 경우에 한해 가이드를 참고한다.
+- [jindo.m.MovableCoord](http://naver.github.io/egjs/latest/doc/eg.MovableCoord.html)
+- [jindo.m.PreventClickEvent](http://jindo.dev.naver.com/blog/2015/01/733)
+- [jindo.m.RadioButton/CheckBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.CheckBox)
+- [jindo.m.SelectBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SelectBox)
 - [jindo.m.Slider](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Slider)
-- [jindo.m.Calendar/DatePicker](https://github.com/naver/jindojs-jmc/wiki/jindo.m.DatePicker)
+- [jindo.m.SlideReveal](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SlideRevael)
+- [jindo.m.Scroll](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Scroll)
+- [jindo.m.ScrollEnd](http://naver.github.io/egjs/latest/doc/jQuery.html#event:scrollEnd)
+- [jindo.m.Tab/SlideTab](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Tab) 
 - [jindo.m.TextArea](https://github.com/naver/jindojs-jmc/wiki/jindo.m.TextArea)
 - jindo.m.TextInput: TextInput 은 Validator 와 연계해 사용되는 컴포넌트로 실제로는 Validator 가 핵심인 컴포넌트이다. 따라서 TextInput 은 Validator 를 참고한다.
-- [jindo.m.SelectBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SelectBox)
-- [jindo.m.RadioButton/CheckBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.CheckBox)
 - [jindo.m.ToggleSlider](https://github.com/naver/jindojs-jmc/wiki/jindo.m.ToggleSlider)
-
+- [jindo.m.Touch](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Touch)
+- [jindo.m.Transition](http://naver.github.io/egjs/latest/doc/jQuery.html#animate)
+- [jindo.m.Validation, jindo.m.Validator](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Validator)
+  - 단, validation 기능이 form element에서 기본으로 제공하기 때문에 native 가 요구사항을 만족하지 않는 경우에 한해 가이드를 참고한다.
+- [jindo.m.Visible](http://naver.github.io/egjs/latest/doc/eg.Visible.html)
