@@ -72,7 +72,7 @@ oSpinner.spin(elTarget);
 ### 마크업 구성요소
 jindo.m.Loading 는 로딩이미지와 로딩텍스트로 구성되어있지만 spin.js 에서는 로딩 이미지 부분만 존재하기 때문에
 로딩 텍스트를 표시하고 싶을 경우 개발자가 별도로 구현을 해야합니다.
-![jindo.m.Loading 의 마크업 구성](/files/40473)
-![spin.js 의 구성](/files/40493)
+![jindo.m.Loading 의 마크업 구성](https://camo.githubusercontent.com/9d3a8634c12ef656a072a63dfe9620cf0ab4b203/68747470733a2f2f692e696d6775722e636f6d2f6b4555514b53362e706e67)
+![spin.js 의 구성](https://camo.githubusercontent.com/dd40f89b615896a9f541872e68ee94093416f802/68747470733a2f2f692e696d6775722e636f6d2f3939626e776f422e706e67)
 ### 이벤트
 spin.js 는 jindo.m.Loading과는 달리 커스텀 이벤트를 제공하지 않습니다.
