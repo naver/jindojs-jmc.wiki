@@ -1,8 +1,6 @@
-# jindo.m.LayerPosition
-
 ## 목적
 
-css의 position 프로퍼티의 fixed 속성을 사용하는데 겪게되는 크로스브라우징 문제를 해결하기 위한 컴포넌트입니다.
+jindo.m.LayerPosition 는 css의 position 프로퍼티의 fixed 속성을 사용하는데 겪게되는 크로스브라우징 문제를 해결하기 위한 컴포넌트입니다.
 특정 엘리먼트(Div) 를 뷰포트를 기준으로 상태적인 특정위치에 계속 자리하게 만드는 역할입니다.
 fixed 가 지원되지 않는 브라우저에서는 absolute 를 이용해서 fixed 와 같이 사용할 수 있도록 합니다.
 검토할만한 기능은 다음과 같습니다.
