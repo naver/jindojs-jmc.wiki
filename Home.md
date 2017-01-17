@@ -9,6 +9,7 @@
   - jindo.m.Flicking
   - jindo.m.SlideFlicking
   - jindo.m.PreviewFlicking
+- [jindo.m.FloatingLayer](https://github.com/naver/jindojs-jmc/wiki/jindo.m.FloatingLayer)
 - [jindo.m.KeyFrame](https://github.com/naver/jindojs-jmc/wiki/jindo.m.KeyFrame)
 - [jindo.m.LayerEffect](https://github.com/naver/jindojs-jmc/wiki/jindo.m.LayerEffect)
 - jindo.m.LayerManager : jQuery 를 이용하여 간단히 구현할 수 있으므로 지원안함
