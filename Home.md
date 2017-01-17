@@ -12,6 +12,7 @@
 - [jindo.m.KeyFrame](https://github.com/naver/jindojs-jmc/wiki/jindo.m.KeyFrame)
 - [jindo.m.LayerEffect](https://github.com/naver/jindojs-jmc/wiki/jindo.m.LayerEffect)
 - jindo.m.LayerManager : jQuery 를 이용하여 간단히 구현할 수 있으므로 지원안함
+- [jindo.m.LayerPosition](https://github.com/naver/jindojs-jmc/wiki/jindo.m.LayerPosition)
 - [jindo.m.Loading](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Loading)
 - [jindo.m.Morph](http://naver.github.io/egjs/latest/doc/jQuery.html#animate)
 - jindo.m.MoreContentButton : UX의 의존관계가 있어 컴포넌트로 지원안함
