@@ -3,6 +3,7 @@
 - [jindo.m.Accordion](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Accordion)
 - [jindo.m.AjaxHistory](https://github.com/naver/jindojs-jmc/wiki/jindo.m.AjaxHistory)
 - [jindo.m.Calendar/DatePicker](https://github.com/naver/jindojs-jmc/wiki/jindo.m.DatePicker)
+- [jindo.m.Dialog](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Dialog)
 - [jindo.m.Effect](http://gsgd.co.uk/sandbox/jquery/easing/)
 - [jindo.m.Flicking](https://github.com/naver/jindojs-jmc/wiki/jindo.m.Flicking)
   - jindo.m.Flicking
