@@ -18,6 +18,7 @@
 - [jindo.m.Morph](http://naver.github.io/egjs/latest/doc/jQuery.html#animate)
 - jindo.m.MoreContentButton : UX의 의존관계가 있어 컴포넌트로 지원안함
 - [jindo.m.MovableCoord](http://naver.github.io/egjs/latest/doc/eg.MovableCoord.html)
+- [jindo.m.PageNavigation](https://github.com/naver/jindojs-jmc/wiki/jindo.m.PageNavigation)
 - [jindo.m.PreventClickEvent](http://jindo.dev.naver.com/blog/2015/01/733)
 - [jindo.m.RadioButton/CheckBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.CheckBox)
 - [jindo.m.SelectBox](https://github.com/naver/jindojs-jmc/wiki/jindo.m.SelectBox)
