@@ -99,10 +99,10 @@ eg.isTransitional();
 > iscroll-probe 버전의 probeType3인 경우에는 useTransition 옵션이 false로 강제 지정된다.
 
 
-### egjs가 가이드 하는 iScroll 필수 옵션
+### egjs가 가이드 하는 IScroll 필수 옵션
 ```js
 // iScroll 적용 예
-var scroll = new iScroll("#wrapper", {
+var scroll = new IScroll("#wrapper", {
 	useTransform : true,
 	HWCompositing : eg.isHWAccelerable(),
 	useTransition : eg.isTransitional()
